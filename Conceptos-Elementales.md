@@ -42,3 +42,20 @@ Lo habitual que, a través del POP3, la persona acceda a su correo y lo descargu
 Es importante destacar que el POP3 sólo permite recibir los mensajes, y no enviarlos. Cuando la persona desea enviar un correo, lo habitual es que el cliente que elija apele al SMTP (Simple Mail Transfer Protocol). Esto quiere decir que, al configurar una cuenta de correo electrónico en un cliente como Outlook Express, por ejemplo, se le indicará al programa que utilice el POP3 para la recepción de mensajes y el SMTP para el envío.
 
 El POP3 descarga los mensajes eliminándolos del servidor. Los mensajes de correo electrónico ya no se encuentran disponibles por correo web o un programa de correo.
+
+#2.Definir las caracteristicas principales de los servidores de correo Microsoft Exchange, exim, postfix, qmail y sendmail, teniendo en cuenta los siguientes aspectos: seguridad, rendimiento,sencillez de configuración, interacción con base de datos, integración con smtp, documentación disponible, tamaño de comunidad. 
+
+**Microsoft Exchange** 
+#3.¿Que son los webmail?, enumera los mas conocidos. 
+
+Es un servicio que permite acceder a tu cuenta de correo electrónico a través de una página web utilizando un navegador y sin descargar los mensajes al propio ordenador.
+
+Este servicio es muy útil, ya que puedes leer, enviar y organizar tu correo electrónico desde cualquier ordenador, desde cualquier parte del mundo, con conexión a Internet.
+
+La privacidad de los usuarios de webmail se lleva a cabo mediante la utilización de nombres de usuario y contraseña únicos.
+
+Los principales servidores de webmail son:
+
+* hotmail
+* gmail
+* yahoo
