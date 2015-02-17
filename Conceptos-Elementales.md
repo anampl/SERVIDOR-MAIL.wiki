@@ -60,6 +60,8 @@ El POP3 descarga los mensajes eliminándolos del servidor. Los mensajes de corre
 
 *Rendimiento*:
 
+*Sencillez configuración*:
+
 *Interaccion con base de datos*: 
 
 En Microsoft Exchange Server 2010, el rol de servidor Buzón de correo hospedaba las bases de datos de carpetas públicas y de buzones y también proporcionaba almacenamiento de mensajes. Ahora, en Exchange Server 2013, el rol de servidor Buzón de correo también incluye los protocoles de acceso de clientes, el servicio de transporte, las bases de datos de buzones y los componentes de mensajería unificada.
@@ -73,7 +75,20 @@ En Exchange 2013, el rol servidor Buzón de correo interactúa directamente con 
 * El servidor de acceso de cliente utiliza LDAP o la interfaz del proveedor de servicio de nombres (NSPI) para conectar con el servidor de Active Directory y recuperar la información de Active Directory del usuario.
 * Los clientes pueden confiar en la trayectoria de rendimiento y confiabilidad avalada por los reconocimientos constantes a los productos de ESET otorgados por organizaciones de evaluación independientes, como Virus Bulletin y AV-Comparatives. ESET es líder en la industria por su promedio general de menciones VB100, habiendo recibido la primera en 1998. Las prestigiosas evaluaciones de AV-Comparatives regularmente le otorgan a ESET la categoría Advanced+ por su rendimiento general y capacidad de detección precisa.
 
-**Exim** 
+*Integracion con smtp*:
+
+*Documentación disponible*:
+
+*Tamaño de la comunidad*:
+
+**Exim**
+*Seguridad*:
+*Rendimiento*:
+*Sencillez de configuración*:
+*Integración con base de datos*:
+*Documentación disponible*:
+*Tamaño comunidad*:
+
 #3.¿Que son los webmail?, enumera los mas conocidos. 
 
 Es un servicio que permite acceder a tu cuenta de correo electrónico a través de una página web utilizando un navegador y sin descargar los mensajes al propio ordenador.
