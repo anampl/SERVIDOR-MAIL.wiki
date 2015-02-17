@@ -46,6 +46,34 @@ El POP3 descarga los mensajes eliminándolos del servidor. Los mensajes de corre
 #2.Definir las caracteristicas principales de los servidores de correo Microsoft Exchange, exim, postfix, qmail y sendmail, teniendo en cuenta los siguientes aspectos: seguridad, rendimiento,sencillez de configuración, interacción con base de datos, integración con smtp, documentación disponible, tamaño de comunidad. 
 
 **Microsoft Exchange** 
+*Seguridad*: 
+*Potentes motores antivirus y antispam 
+*Potentes tecnologías permiten una mayor velocidad de escaneo con menor consumo de recursos del sistema.
+*Alto desempeño 
+*El motor asegura un mayor desempeño y estabilidad con mínimos requisitos de memoria.
+*Protección completa 
+*La aplicación ofrece una protección completa de Microsoft Exchange Server y es compatible con DAG (Grupo de disponibilidad de base de datos).
+*Configuración flexible 
+*Kaspersky Security para Microsoft Exchange ofrece una configuración flexible y fácil de usar para asegurar protección contra spam y malware que cumple con los objetivos de seguridad de su empresa.
+*Compatibilidad con múltiples idiomas 
+*La aplicación realiza escaneo antispam de mensajes escritos en diferentes idiomas, incluyendo conjuntos de idiomas asiáticos
+
+*Rendimiento*:
+
+*Interaccion con base de datos*: 
+
+En Microsoft Exchange Server 2010, el rol de servidor Buzón de correo hospedaba las bases de datos de carpetas públicas y de buzones y también proporcionaba almacenamiento de mensajes. Ahora, en Exchange Server 2013, el rol de servidor Buzón de correo también incluye los protocoles de acceso de clientes, el servicio de transporte, las bases de datos de buzones y los componentes de mensajería unificada.
+En Exchange 2013, el rol servidor Buzón de correo interactúa directamente con Active Directory, el servidor de acceso de clientes y los clientes de Microsoft Outlook en el siguiente proceso:
+
+* El servidor Buzón de correo usa LDAP para obtener acceso a la información de la configuración del destinatario,        del servidor y de la organización desde Active Directory.
+* El servidor de acceso de cliente envía solicitudes de los clientes al servidor de buzones de correo y devuelve datos del mismo a los clientes. El servidor de acceso de clientes también tiene acceso a los archivos de la libreta de direcciones en línea (OAB) en el servidor de buzones de correo mediante el uso compartido de archivos de NetBIOS. El servidor de acceso de clientes envía mensajes, datos de disponibilidad, configuraciones de perfil de cliente y los datos OAB entre el cliente y el servidor de buzones de correo.
+* Los clientes de Outlook dentro del firewall, acceden al servidor Acceso de clientes para enviar y recuperar mensajes. Los clientes de Outlook que están fuera del firewall pueden tener acceso al servidor de acceso de clientes mediante Outlook Anywhere (que utiliza el RPC sobre el componente proxy HTTP).
+* Se puede acceder a los buzones de correo de las carpetas públicas a través de RPC por HTTP, independientemente de si el cliente está fuera o dentro del firewall.
+* El PC con permisos de solo administrador recupera la información de la topología de Active Directory desde el servicio de topología de Microsoft Exchange Active Directory. También recupera información de directivas de direcciones de correo electrónico y de listas de direcciones.
+* El servidor de acceso de cliente utiliza LDAP o la interfaz del proveedor de servicio de nombres (NSPI) para conectar con el servidor de Active Directory y recuperar la información de Active Directory del usuario.
+* Los clientes pueden confiar en la trayectoria de rendimiento y confiabilidad avalada por los reconocimientos constantes a los productos de ESET otorgados por organizaciones de evaluación independientes, como Virus Bulletin y AV-Comparatives. ESET es líder en la industria por su promedio general de menciones VB100, habiendo recibido la primera en 1998. Las prestigiosas evaluaciones de AV-Comparatives regularmente le otorgan a ESET la categoría Advanced+ por su rendimiento general y capacidad de detección precisa.
+
+**Exim** 
 #3.¿Que son los webmail?, enumera los mas conocidos. 
 
 Es un servicio que permite acceder a tu cuenta de correo electrónico a través de una página web utilizando un navegador y sin descargar los mensajes al propio ordenador.
